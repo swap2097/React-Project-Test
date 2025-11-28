@@ -1,0 +1,65 @@
+/* Base styling */
+.light-dark-mode {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Container styling */
+.container {
+    padding: 20px 40px;
+    border-radius: 10px;
+    text-align: center;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* LIGHT THEME */
+body.light {
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+body.light .container {
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* DARK THEME */
+body.dark {
+    background-color: #1a1a1a;
+    color: #f1f1f1;
+}
+
+body.dark .container {
+    background-color: #2b2b2b;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+/* Button styling */
+button {
+    margin-top: 14px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Light button */
+body.light button {
+    background-color: #222;
+    color: white;
+}
+
+/* Dark button */
+body.dark button {
+    background-color: #f1f1f1;
+    color: #222;
+}
+
+button:hover {
+    opacity: 0.8;
+}

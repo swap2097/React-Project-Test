@@ -1,0 +1,75 @@
+/* General container */
+div {
+    font-family: "Inter", sans-serif;
+}
+
+/* Main wrapper */
+.qr-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+}
+
+/* Heading */
+.qr-container h1 {
+    font-size: 2rem;
+    color: #007bff;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Input + Button Row */
+.qr-input-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.qr-input-area input {
+    width: 280px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.qr-input-area input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Button */
+.qr-input-area button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.qr-input-area button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.qr-input-area button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* QR Code area */
+.qr-display {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}

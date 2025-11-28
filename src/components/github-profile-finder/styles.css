@@ -1,0 +1,116 @@
+.github-profile-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f9f9f9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.input-wrapper {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-wrapper input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-wrapper input:focus {
+    border-color: #0070f3;
+    box-shadow: 0 0 4px rgba(0, 118, 255, 0.4);
+}
+
+.input-wrapper button {
+    padding: 10px 18px;
+    font-size: 16px;
+    border: none;
+    background: #0070f3;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.input-wrapper button:hover {
+    background: #0059c9;
+}
+
+/* User Card */
+.user {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user img.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #e5e5e5;
+}
+
+.user a {
+    font-size: 24px;
+    color: #0070f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.user a:hover {
+    text-decoration: underline;
+}
+
+.user p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #444;
+}
+
+.user>div:nth-child(3) {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.user>div:nth-child(3) div {
+    flex: 1;
+    background: #f3f3f3;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+}
+
+.user>div:nth-child(3) div p:first-child {
+    font-size: 14px;
+    color: #666;
+}
+
+.user>div:nth-child(3) div p:last-child {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .input-wrapper {
+        flex-direction: column;
+    }
+
+    .user>div:nth-child(3) {
+        flex-direction: column;
+    }
+}

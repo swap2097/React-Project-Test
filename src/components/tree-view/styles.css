@@ -1,0 +1,47 @@
+/* MenuItem.css */
+
+ol {
+    list-style-type: none;
+    padding-left: 15px;
+    margin: 5px 0;
+    font-family: "Inter", sans-serif;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.menu-item:hover {
+    background-color: #f3f4f6;
+    /* light gray hover */
+}
+
+.menu-label {
+    font-weight: 500;
+    color: #333;
+    font-size: 15px;
+}
+
+.toggle-icon {
+    font-size: 18px;
+    color: #007bff;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.2s ease;
+}
+
+.toggle-icon:hover {
+    transform: scale(1.1);
+}
+
+.child-menu {
+    margin-left: 20px;
+    border-left: 2px solid #e5e7eb;
+    padding-left: 10px;
+}

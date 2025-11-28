@@ -1,0 +1,117 @@
+/* Main wrapper styling */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    background: #f5f7fa;
+    padding: 40px 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Toggle button */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 25px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Accordion container */
+.accordian {
+    width: 100%;
+    max-width: 650px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* Individual accordion item */
+.item {
+    border-bottom: 1px solid #e0e0e0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.item:hover {
+    background-color: #f9f9f9;
+}
+
+/* Question (title row) */
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #333;
+}
+
+.title h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.title span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #007bff;
+    transition: transform 0.3s ease;
+}
+
+/* Optional: rotate + to - when open (if you add dynamic +/- in JS) */
+.item.active .title span {
+    transform: rotate(45deg);
+}
+
+/* Answer (content area) */
+.content {
+    background-color: #fafafa;
+    color: #555;
+    font-size: 16px;
+    padding: 0 20px;
+    overflow: hidden;
+    line-height: 1.6;
+    max-height: 0;
+    opacity: 0;
+    transition: all 0.35s ease-in-out;
+}
+
+/* When open, animate height */
+.item .content {
+    padding: 0 20px;
+}
+
+/* Visible state */
+.item.open .content {
+    max-height: 300px;
+    /* adjust based on your answer length */
+    padding: 18px 20px;
+    opacity: 1;
+}
+
+/* Smooth fade-in for text */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
